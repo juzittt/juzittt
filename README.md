@@ -1,11 +1,10 @@
 <div align="center">
 
 # `juzittt`
+
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F73678&center=true&width=450&lines=Java+Backend+Developer)](https://github.com/juzittt)
-<br/>
-> Work smarter, not harder.
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=300&size=15&duration=2500&pause=500&color=F73678&center=true&vCenter=true&multiline=true&width=450&lines=Java+Backend+Developer;Work+smart%2C+not+hard!)](https://git.io/typing-svg)
 
 <br/>
 
